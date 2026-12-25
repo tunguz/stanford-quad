@@ -103,7 +103,7 @@ function show(i){
  $('credit').textContent=r.cutaway?'Three.js cutaway':'Three.js reconstruction';
  $('preview').src=r.preview;
  $('preview').alt=r.location+' · '+r.title+' in the model. Open this view in 3D.';
- $('zoom').href=$('model').href='./?v=1.28.0#'+r.key;
+ $('zoom').href=$('model').href='./?v=1.28.1#'+r.key;
  $('sources').replaceChildren();
  for(const [name,url] of [['Hall, 1921 · p. '+r.folio,r.scan],...r.photos]){
    const a=document.createElement('a');a.textContent=name;a.href=url;a.target='_blank';a.rel='noopener';
